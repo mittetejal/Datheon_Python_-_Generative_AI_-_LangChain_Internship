@@ -1,0 +1,12 @@
+# Secrets
+.env
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Local vector databases and uploads
+task2_rag_assistant/chroma_db/
+task4_streamlit_chatbot/chroma_db/
+.streamlit/secrets.toml
+.DS_Store

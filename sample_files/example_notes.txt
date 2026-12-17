@@ -1,0 +1,5 @@
+Sample notes for testing the Task 3 local file reader.
+
+Retrieval-Augmented Generation (RAG) combines information retrieval with text generation. A typical RAG pipeline loads documents, splits them into chunks, creates embeddings, stores vectors in a vector database, retrieves relevant chunks, and asks a language model to answer using the retrieved context.
+
+Embeddings represent text as numerical vectors. Similar meanings are often located near each other in the embedding space. A vector database can search for semantically similar chunks efficiently.
